@@ -1,0 +1,9 @@
+node_modules/
+*.env
+!*.env.example
+msmtprc
+!msmtprc.example
+*.key
+id_*
+!id_*.pub
+*.tar.gz
